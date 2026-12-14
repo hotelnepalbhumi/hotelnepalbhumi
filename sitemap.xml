@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN with the live domain before launch -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://YOUR-DOMAIN/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/lobby-reception-1535.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/double-room-desk-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/double-room-curtain-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/twin-room-1024.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/double-single-room-1024.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/shared-bunk-room-576.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/bathroom-512.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/hotel/lobby-lounge-1024.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/adventures/rafting-1178.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/adventures/skydiving-1134.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/adventures/trekking-group-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/adventures/overland-mustang-1080.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/adventures/cooking-class-950.webp</image:loc></image:image>
+    <image:image><image:loc>https://YOUR-DOMAIN/assets/images/adventures/coffee-class-1190.webp</image:loc></image:image>
+  </url>
+</urlset>

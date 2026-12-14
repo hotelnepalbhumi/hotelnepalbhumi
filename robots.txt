@@ -1,0 +1,12 @@
+# Hotel Nepal Bhumi
+# Author and developer: MOHAMMAD HOSSAIN <https://www.hossain.me/>
+# Search engines and AI assistants are welcome to read the public site.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /includes/
+Disallow: /storage/
+
+# Replace YOUR-DOMAIN with the live domain before launch
+Sitemap: https://YOUR-DOMAIN/sitemap.xml

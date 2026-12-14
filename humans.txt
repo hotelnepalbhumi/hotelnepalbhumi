@@ -1,0 +1,8 @@
+/* TEAM */
+Author and developer: MOHAMMAD HOSSAIN
+Portfolio: https://www.hossain.me/
+
+/* SITE */
+Name: Hotel Nepal Bhumi
+Location: Thamel, Kathmandu, Nepal
+Built with: HTML, CSS, JavaScript, PHP
